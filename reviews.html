@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customers Reviews</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header id="reviewheader">
+    <div id="reviewnav">    
+        <img src="images/moon.png">
+        <h2 class="stylefont">MOON CAFE</h2>
+    </div>
+    <nav>    
+        <a href="index.html" style="color:white; text-decoration: none;">Home</a>
+        <a href="menu.html" style="color: white; text-decoration: none;">Menu</a>
+        <a href="about.html" style="color:white; text-decoration: none;">About</a>
+        <a href="contact.html" style="color: white; text-decoration: none;">Contact</a>
+        <a href="query.html">
+            <button id="querybtn">Any Queries</button>
+        </a>
+    </nav>
+    </header>
+    
+    <div id="reviewContainer">
+        <h1 id="h1">Customers Reviews</h1>
+        <div id="overlay"></div>
+        <div id="contents"></div>
+    </div>
+    <script>
+        var contents = document.getElementById("contents")
+fetch("https://jsonplaceholder.typicode.com/comments?_limit=6")
+.then(response=> response.json())
+.then(data => {
+    data.forEach(element => {
+        var newdiv = document.createElement("div")
+        newdiv.setAttribute("class","review")
+        newdiv.innerHTML = `<h3>${element.name}</h3>
+                            <p>${element.email}</p>
+                            <p>${element.body}</p>`
+    contents.appendChild(newdiv)});
+})
+.catch(error => {
+    var errdiv = document.createElement("div")
+    errdiv.setAttribute("class", "errordiv")
+    errdiv.innerHTML = "<p>Unable to load the customer review.....</p>"
+    contents.appendChild(errdiv)
+});
+
+    </script>
+</body>
+</html>

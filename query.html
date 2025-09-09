@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queries</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="headers" style="background-color: black; color: white;">
+    <div id="navbar">
+        <img src="images/moon.png">
+        <h2 class="stylefont">MOON CAFE</h2>
+    </div>
+    <nav>    
+        <a href="index.html" style="color:white; text-decoration: none">Home</a>
+        <a href="menu.html" style="color: white; text-decoration: none;">Menu</a>
+        <a href="about.html" style="color:white; text-decoration: none;">About</a>
+        <a href="contact.html" style="color: white; text-decoration: none;">Contact</a>
+        <a href="query.html">
+            <button id="querybtn">Any Queries</button>
+        </a>
+    </nav>
+    </header> 
+
+    <div id="queryContainer">
+        <h1 id="h1">Query Form</h1>
+        <div id="overlay"></div>
+        <form id="queryContents" autocomplete="off">
+            <input id="name" type="text" placeholder="Enter your Name">
+            <input id="email" type="email" placeholder="Enter your EmailID">
+            <textarea id="queries" placeholder="Type your query..."></textarea>
+            <button id="submitbtn" type="submit">SUBMIT</button>
+        </form>    
+    </div>
+
+    <script>
+        var form = document.getElementById("queryContents")
+        form.addEventListener("submit", function(event){
+            event.preventDefault()
+
+            const name = document.getElementById("name").value.trim()
+            const email = document.getElementById("email").value.trim()
+            const queries = document.getElementById("queries").value.trim()
+            if(name === "" | email === "" | queries === ""){
+                alert("Please fill out all fields.")
+                return;
+            }
+            const emailpattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+            if (!emailpattern.test(email)){
+                alert("please enter a valid email address.")
+                return
+            }
+
+            alert("Thank you! Your Query has been submitted")
+            form.reset()
+        })
+    </script>
+</body>
+</html>

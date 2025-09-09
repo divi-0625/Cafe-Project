@@ -1,0 +1,318 @@
+
+/* ========== INDEX FILE STYLES ========== */
+
+*{
+    margin: 0;
+    padding: 0;
+}
+html, body{
+    height: 100%;
+    overflow: hidden;
+}
+#headers{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;    
+}
+#navbar{
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+}
+nav{
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+}
+#backgroundImg{
+    background-image: url(images/coffee.jpg);
+    background-size: cover;
+    background-position: 100% center;
+    height:89%;
+}
+#backgroundText{
+    text-align: right;
+    padding: 10%;
+    padding-top: 13%;
+    font-size:x-large;
+}
+#btn{
+     color: white;
+     background-color:rgb(163, 72, 11);
+     position: fixed;
+     right: 300px;
+     bottom: 50px;
+     padding: 10px;
+     border: 5px;
+     border-radius: 10px;
+}
+#reviewbtn{
+    color: white;
+    background-color: rgb(163, 72, 11);
+    position: fixed;
+    bottom: 50px;
+    right: 120px;
+    padding: 10px;
+    border: 5px;
+    border-radius: 10px;
+}
+.stylefont {
+  font-family: "Varela Round", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.stylefont2 {
+  font-family: "Cookie", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 55px;
+}
+
+
+
+
+/* ========== INDEX FILE MEDIA SCREEN ==========*/
+
+@media screen and (max-width: 768px) {
+    #headers{
+        flex-direction: column;
+        align-items: center;
+        padding: 15px;
+        gap: 10px;
+    }
+    #navbar{
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    nav{
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    #backgroundImg{
+        background-position: center center;
+    }
+    #backgroundText{
+        text-align: center;
+        padding: 5%;
+        font-size: large;
+        padding-top: 20%;
+    }
+    
+}
+
+
+/* ========== REVIEWS FILE STYLES ========== */
+
+*{
+        margin: 0;
+        padding: 0;
+    }
+    html, body{
+        height: 100%;
+    }
+    #reviewheader{
+        display: flex;
+        justify-content: space-between;
+        background-color: black;
+        color: white;
+        padding: 30px;
+    }
+    #reviewnav{
+        display: flex;
+        justify-content: flex-start;
+        gap: 10px;
+    }
+    #reviewContainer{
+        position: relative;
+        background-image: url(images/coffee.jpg);
+        background-size: cover;
+        background-position: 100% center;
+        height:89%;
+        width: 100%;
+        z-index: 0;
+    }
+    #overlay{
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0,0,0,0.7);
+        z-index: 1;
+    }
+    #contents{
+        position: relative;
+        z-index: 2;
+    }
+    .review{
+        padding: 20px;
+        color: white;
+        gap: 20px;
+    }
+    #backtohome{
+        background-color: black;
+        color: white;
+        position: fixed;
+        left: 48%;
+        padding: 10px;
+        z-index: 2;
+        border: 5px;
+        border-style: double;
+    }
+    .errordiv{
+        color: white;
+        font-size: larger;
+    }
+    #h1{
+        position: relative;
+        z-index: 3;
+        color: white;
+        text-align: center;
+    }
+    #querybtn{
+        color: white;
+        padding: 3px;
+        background-color:  rgb(163, 72, 11);
+        border-radius: 60px;
+        border: none;
+    }
+    
+
+
+/* =========== QUERY FILE STYLES =========== */
+
+    #queryContainer{
+        position: relative;
+        background-image: url(images/coffee.jpg);
+        background-size: cover;
+        background-position: 100% center;
+        height:89%;
+        width: 100%;
+        z-index: 0;
+    }
+    #queryContents{
+        position: relative;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;   
+        align-items: center;
+        margin: 50px;
+    }
+    input{
+        padding: 20px;
+        width: 30%;
+        margin: 20px;
+        font-size: large;
+        border-radius: 20px;
+    }
+    textarea{
+        padding: 20px;
+        padding-bottom: 35px;
+        width: 30%;
+        margin: 20px;
+        font-size: large;
+        border-radius: 20px; 
+    }
+    #submitbtn{
+        margin: 30px;
+        padding: 10px;
+    }
+
+
+/* ========== ABOUT FILE STYLES ========== */
+
+#aboutContainer{
+        position: relative;
+        background-image: url(images/coffee.jpg);
+        background-size: cover;
+        background-position: 100% center;
+        height:89%;
+        width: 100%;
+        z-index: 0;    
+}    
+
+
+/* ========== CONTACT FILE STYLES ========== */
+
+#contactContainer{
+        position: relative;
+        background-image: url(images/coffee.jpg);
+        background-size: cover;
+        background-position: 100% center;
+        height:89%;
+        width: 100%;
+        z-index: 0;      
+}
+
+
+/* =========== MENU FILE STYLES =========== */
+
+#menuContainer{
+        position: relative;
+        background-image: url(images/coffee.jpg);
+        background-size: cover;
+        background-position: 100% center;
+        height:89%;
+        width: 100%;
+        z-index: 0;      
+}
+#menuContents{
+    position: relative;
+    z-index: 2;
+    color: white;
+    padding: 30px;
+    
+    font-size: large;
+    gap: 20px;
+}
+.menutitle{
+    padding-left: 0;
+    margin: 20px;
+    margin-left: auto;
+}   
+.p{
+    margin-left: 50px;
+} 
+
+
+/* =========== ABOUT FILE STYLES ========== */
+
+#aboutContents{
+    position: relative;
+    z-index: 2;
+    color: white;
+    margin: 30px;
+}
+#title{
+    margin: 20px;
+}
+.about{
+    font-size: larger;
+}
+ul{
+   margin: 30px; 
+   margin-left: 100px;
+   font-size: larger;
+}
+
+
+/* ========== CONTACT FILE STYLES ========== */
+
+#contactContents{
+    margin: 30px;
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+#h3{
+    text-align: center;
+}
+#details{
+    margin: 50px;
+    font-size: xx-large;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
